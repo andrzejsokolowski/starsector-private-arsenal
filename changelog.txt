@@ -1,3 +1,6 @@
+Version 1.6.0 (2026-12-27)
+- Reverse Engineering Hub III now takes ships without a story point improvement. Without the improvement you get no blueprint, the same as for weapons and fighter wings.
+
 Version 1.5.1 (2026-12-10)
 - Now lists Starsector 0.98.5a-RC10 as its game version.
 
