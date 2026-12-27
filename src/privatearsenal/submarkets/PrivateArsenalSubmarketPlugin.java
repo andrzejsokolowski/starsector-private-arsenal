@@ -62,7 +62,7 @@ public class PrivateArsenalSubmarketPlugin extends BaseArsenalSubmarketPlugin {
         if (tier >= 2) {
             addProducedFighters(); // tier 2+
         }
-        // Ships are only stocked (and sold in the fleet screen) when the player opts in via LunaSettings.
+        // Ships are only stocked (and sold in the fleet screen) when a ship setting is on in LunaSettings.
         if (tier >= 3 && sellsAnyShips()) {
             addProducedShips(); // tier 3+
         }

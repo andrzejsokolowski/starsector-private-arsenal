@@ -184,10 +184,10 @@ public class ReverseEngSettings {
     /**
      * When enabled, a Tier 3 hub's Private Arsenal stocks reverse-engineered ships and
      * shows in the fleet screen so they can be bought directly (skipping Heavy Industry).
-     * Off by default: normally you still need Heavy Industry to build ships from blueprints.
+     * On by default: an unimproved hub makes no blueprint, so this is what a ship gives there.
      */
     public static boolean sellShipsInFleet() {
-        return getBoolean("repa_re_sell_ships_in_fleet", false);
+        return getBoolean("repa_re_sell_ships_in_fleet", true);
     }
 
     // --- Stock the player's known blueprints too (the old Dark QOL behaviour), off by default ---
